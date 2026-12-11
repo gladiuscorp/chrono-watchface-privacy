@@ -1,8 +1,8 @@
 # Privacy Policy for Chrono Watchface
 
-Effective date: August 13, 2026
+Effective date: December 11, 2026
 
-Chrono Watchface is a resource-only Wear OS watch face published by gladius corp.
+Chrono Watchface is a resource-only Wear OS watch face published by ClearcodeMD Corp.
 
 ## Data collection and sharing
 
@@ -26,4 +26,4 @@ If the watch face's data practices change, this policy and the Google Play Data 
 
 ## Contact
 
-For privacy questions, use the developer contact information shown on the Chrono Watchface Google Play listing.
+For privacy questions, email clearcodemd@gmail.com, or use the developer contact information shown on the Chrono Watchface Google Play listing.
